@@ -2,5 +2,5 @@ services:
   - type: web
     name: asraya-demo
     runtime: static
-    buildCommand: node --check app.js
-    staticPublishPath: .
+    buildCommand: node --check app.js && mkdir -p dist/assets && cp index.html style.css app.js dist/ && cp assets/asraya-logo.png dist/assets/
+    staticPublishPath: ./dist
